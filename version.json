@@ -1,6 +1,1 @@
-{
- "version": "1.0.0",
- "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.0.0/minhas-musicas-v1.0.0.zip",
- "sha256": "c5d0e2110a194edd521f18bde5b4a82d3fb203d3cb8b28ab9135df8deb83aa12",
- "notas": "Versao inicial: cifras, busca, setlists, karaoke MIDI com mixer, tocar junto MP3/WAV e stems, PWA PC+iPhone, atualizador automatico."
-}
+{"version":"1.0.1","url":"https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.0.1/minhas-musicas-v1.0.1.zip","sha256":"cf842c2498a3bcfa69a6c899945fbd1bb92abafa1cafdcb4bb39da6e8b1a2c74","notes":"Importacao em lote do pendrive/PC (centenas de MIDI/MP3, pasta inteira, sem duplicar) e correcao do andamento MIDI (tocava rapido demais)."}
