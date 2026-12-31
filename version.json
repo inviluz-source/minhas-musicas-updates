@@ -1,1 +1,7 @@
-{"app":"minhas-musicas","version":"1.7.24","url":"https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.24/minhas-musicas-v1.7.24.zip","sha256":"c03654eab5b71dcdfbd7295ac34f338f1b6a3ed9acb3a769dca4885cf6387f55"}
+{
+ "app": "minhas-musicas",
+ "version": "1.7.26",
+ "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.26/minhas-musicas-v1.7.26.zip",
+ "sha256": "ec63fbe713a40b861e38f689f29d579bdf0156191c4e737aabefafe42bb40f0f",
+ "notas": "Boot sem travar antes da porta: log direto em arquivo, dados/logica assincronos apos listen, journal/db fatiados, supervisor reinicia filho sem anunciar porta"
+}
