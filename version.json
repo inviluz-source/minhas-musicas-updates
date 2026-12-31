@@ -1,7 +1,7 @@
 {
  "app": "minhas-musicas",
- "version": "1.7.26",
- "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.26/minhas-musicas-v1.7.26.zip",
- "sha256": "ec63fbe713a40b861e38f689f29d579bdf0156191c4e737aabefafe42bb40f0f",
- "notas": "Boot sem travar antes da porta: log direto em arquivo, dados/logica assincronos apos listen, journal/db fatiados, supervisor reinicia filho sem anunciar porta"
+ "version": "1.7.27",
+ "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.27/minhas-musicas-v1.7.27.zip",
+ "sha256": "62e49b7f7bfb4056f5e7f1d6560f7c0c0391b8669c4a731598bffeb939f70983",
+ "notas": "Estabilidade v1.7.27: analise MIDI em worker com timeout, tetos anti-patologico na harmonia/parse, fatias por tempo, polling leve de organizacao, heartbeat por progresso com causa no log e backoff"
 }
