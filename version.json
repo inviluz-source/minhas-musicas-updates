@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.30",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.30/minhas-musicas-v1.7.30.zip",
-  "sha256": "92ce96de39a2458d0b0ffc86b69add00face59a243db225ee4352bb2ad6ac47c",
-  "notas": "Lightweight app for phone/tablet to search, sing, use setlists and remotely control the notebook; MP3 on the phone with reduced vocals for approximate karaoke; financial and user/invite features are owner-only in the lightweight app and the server blocks other users; payload about 16x smaller; full experience on the notebook."
+  "version": "1.7.31",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.31/minhas-musicas-v1.7.31.zip",
+  "sha256": "8a632c06693400b6bdf783ac3982671341469d606fc3fb620ea5802070668309",
+  "notes": "Corrige requisição inválida no app leve (convite e POST), formatos do WhatsApp e mensagem de erro mais clara."
 }
