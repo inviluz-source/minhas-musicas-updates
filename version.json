@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.28",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.28/minhas-musicas-v1.7.28.zip",
-  "sha256": "9f22c8b6b75f7d45b6e461b27a422bfcba162c5809f52c17f222d175a817e300",
-  "notas": "v1.7.28: pastas automaticas por fonte Com MIDI/So audio/MIDI+audio sem mover pastas, selo audio nao vai ao teclado; mixer SX920 estado 16 canais, volume unico sem salto, canais ausentes resetados, pausa sem divergir, diagnostico SX920 com log."
+  "version": "1.7.29",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.29/minhas-musicas-v1.7.29.zip",
+  "sha256": "e6225f304a854b8b48a48df49c905508370cb8926b273fb997ca023d1ada9aec",
+  "notas": "v1.7.29: Cantar tela cheia toque celular/tablet/PC touch; gestos esquerda proxima direita anterior cima comandos; Voltar/setas em faixas reservadas sem cobrir letra/cifra; tela clara/escura; Aprendiz visivel; computador setas fisicas."
 }
