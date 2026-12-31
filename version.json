@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.31",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.31/minhas-musicas-v1.7.31.zip",
-  "sha256": "8a632c06693400b6bdf783ac3982671341469d606fc3fb620ea5802070668309",
-  "notas": "Corrige requisição inválida no app leve (convite e POST), formatos do WhatsApp e mensagem de erro mais clara."
+  "version": "1.7.32",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.32/minhas-musicas-v1.7.32.zip",
+  "sha256": "17bdf3b9b2fb6cf273007e2bc8b58ccf7c0fccedd35fd2010216fffe428e4d89",
+  "notas": "Teclado no notebook: espaço tocar/pausar; setas toque próxima/anterior, segurar avança/retrocede. Inclui correção do convite da v1.7.31."
 }
