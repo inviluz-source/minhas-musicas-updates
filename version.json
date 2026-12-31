@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.29",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.29/minhas-musicas-v1.7.29.zip",
-  "sha256": "e6225f304a854b8b48a48df49c905508370cb8926b273fb997ca023d1ada9aec",
-  "notas": "v1.7.29: Cantar tela cheia toque celular/tablet/PC touch; gestos esquerda proxima direita anterior cima comandos; Voltar/setas em faixas reservadas sem cobrir letra/cifra; tela clara/escura; Aprendiz visivel; computador setas fisicas."
+  "version": "1.7.30",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.30/minhas-musicas-v1.7.30.zip",
+  "sha256": "92ce96de39a2458d0b0ffc86b69add00face59a243db225ee4352bb2ad6ac47c",
+  "notas": "Lightweight app for phone/tablet to search, sing, use setlists and remotely control the notebook; MP3 on the phone with reduced vocals for approximate karaoke; financial and user/invite features are owner-only in the lightweight app and the server blocks other users; payload about 16x smaller; full experience on the notebook."
 }
