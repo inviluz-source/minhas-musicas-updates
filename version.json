@@ -1,7 +1,7 @@
 {
- "app": "minhas-musicas",
- "version": "1.7.27",
- "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.27/minhas-musicas-v1.7.27.zip",
- "sha256": "62e49b7f7bfb4056f5e7f1d6560f7c0c0391b8669c4a731598bffeb939f70983",
- "notas": "Estabilidade v1.7.27: analise MIDI em worker com timeout, tetos anti-patologico na harmonia/parse, fatias por tempo, polling leve de organizacao, heartbeat por progresso com causa no log e backoff"
+  "app": "minhas-musicas",
+  "version": "1.7.28",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.28/minhas-musicas-v1.7.28.zip",
+  "sha256": "9f22c8b6b75f7d45b6e461b27a422bfcba162c5809f52c17f222d175a817e300",
+  "notas": "v1.7.28: pastas automaticas por fonte Com MIDI/So audio/MIDI+audio sem mover pastas, selo audio nao vai ao teclado; mixer SX920 estado 16 canais, volume unico sem salto, canais ausentes resetados, pausa sem divergir, diagnostico SX920 com log."
 }
