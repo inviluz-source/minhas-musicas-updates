@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.34",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.34/minhas-musicas-v1.7.34.zip",
-  "sha256": "6ddf27c05b76c9aaa806cf6aa04864e22a035e89ca3d4a6f5b88c0f30b290cb8",
-  "notas": "Celular e palco: app leve com area segura, abas legiveis, tela acesa ao tocar e instrucao de instalacao no iPhone; primeiros 10 minutos guiados; pedal Bluetooth proxima/anterior; botoes de toque 44px; offline sem dependencia nova de rede no cantar."
+  "version": "1.7.35",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.35/minhas-musicas-v1.7.35.zip",
+  "sha256": "de2ae976c14c6bacdee0ebd486b6a1826b4e71c6c187cf7cb3af25ff56b20fcf",
+  "notas": "Confirmacao dentro da pagina no lugar da caixinha nativa do navegador, nos dois apps; busca interna da setlist rapida com cache por musica, sem varrer o acervo a cada pesquisa."
 }
