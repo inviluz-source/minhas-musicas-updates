@@ -1,7 +1,7 @@
 {
   "app": "minhas-musicas",
-  "version": "1.7.33",
-  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.33/minhas-musicas-v1.7.33.zip",
-  "sha256": "a881dd05913e500fa576c91f6e2b111db741a23d92cddd09307b1637ea68d503",
-  "notas": "Homologacao 01/01/2027: gravacao rapida via journal sem recarregar acervo; permissao de apagar setlist/musica; busca mantem escopo; auditoria sem Invalid Date; player com duracao pausado e Repetir liga/desliga loop; diretivas ChordPro fora do corpo."
+  "version": "1.7.34",
+  "url": "https://github.com/inviluz-source/minhas-musicas-updates/releases/download/v1.7.34/minhas-musicas-v1.7.34.zip",
+  "sha256": "6ddf27c05b76c9aaa806cf6aa04864e22a035e89ca3d4a6f5b88c0f30b290cb8",
+  "notas": "Celular e palco: app leve com area segura, abas legiveis, tela acesa ao tocar e instrucao de instalacao no iPhone; primeiros 10 minutos guiados; pedal Bluetooth proxima/anterior; botoes de toque 44px; offline sem dependencia nova de rede no cantar."
 }
